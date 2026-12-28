@@ -1,0 +1,1133 @@
+{
+  "category": "L5",
+  "version": "2024 · Balotario Oficial SUCAMEC",
+  "questions": [
+    {
+      "id": "OF-01",
+      "topic": "Marco legal y delitos",
+      "scope": "general",
+      "prompt": "1. Según el artículo 279-G Código Penal Peruano, constituye delito el que sin estar debidamente autorizado:",
+      "options": [
+        "Presta un arma de fuego.",
+        "Porta o tiene en su poder armas de fuego.",
+        "Trafica armas de fuego.",
+        "A, B y C son correctas.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-02",
+      "topic": "Marco legal y delitos",
+      "scope": "general",
+      "prompt": "2. Según el Artículo 279-G, del Código Penal Peruano constituye delito el que con fines ilícitos:",
+      "options": [
+        "Facilita un arma de fuego.",
+        "Alquila un arma de fuego.",
+        "Presta un arma de fuego.",
+        "A, B y C son correctas.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-03",
+      "topic": "Marco legal y delitos",
+      "scope": "general",
+      "prompt": "3. Según el Artículo 279-G del Código Penal Peruano constituye delito el que sin estar debidamente autorizado:",
+      "options": [
+        "Fabrica y comercializa armas de fuego.",
+        "Modifica y almacenan armas de fuego.",
+        "Usa y porta armas de fuego.",
+        "Trafica y suministra armas de fuego.",
+        "Todas las anteriores son correctas."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-04",
+      "topic": "Marco legal y delitos",
+      "scope": "general",
+      "prompt": "4. Según el Artículo 279-G del Código Penal Peruano constituye delito el que sin estar debidamente autorizado:",
+      "options": [
+        "Fabrica y comercializa cualquier tipo de municiones.",
+        "Fabrica y comercializa accesorios de armas de fuego.",
+        "Comercializa materiales destinados a la fabricación de armas de fuego o municiones.",
+        "A, B y C son correctas.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-05",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "5. Según el Artículo 70 numeral 70.3 de la Ley 30299 podrán ser inhabilitadas por la SUCAMEC por un lapso de dos (02) años las personas que reporten en dos eventos distintos en un lapso de 2 años:",
+      "options": [
+        "La pérdida de arma de fuego.",
+        "El hurto de arma de fuego.",
+        "El robo de arma de fuego.",
+        "A, B y C son correctas.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-06",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "6. Según el Artículo 70 numeral 70.1 de la Ley 30299 la pérdida, robo o hurto de cualquier arma de fuego debe ser comunicada a la SUCAMEC dentro de:",
+      "options": [
+        "72 horas.",
+        "30 días.",
+        "48 horas.",
+        "24 horas.",
+        "12 horas."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "OF-07",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "7. Según el Art.20 del Reglamento, no cumplir con trasladar las armas de fuego descargadas o desabastecidas bajo la modalidad de Deporte y tiro recreativo es una falta grave y se sanciona con:",
+      "options": [
+        "Multa.",
+        "Decomiso.",
+        "Incautación.",
+        "Cancelación de licencia.",
+        "A y B son correctas."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-08",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "8. Según el Art.37 Inciso e) de la Ley 30299 portar o usar armas de fuego bajo el consumo de alcohol o bajo los efectos de sustancias estupefacientes o psicotrópicas es una falta muy grave y se sanciona con:",
+      "options": [
+        "Multa.",
+        "Decomiso.",
+        "Internamiento temporal.",
+        "Incautación.",
+        "A y B son correctas."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-09",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "9. Según el Art.37 Inciso h) de la Ley 30299 Usar un arma distinta a la indicada en la tarjeta de propiedad o autorizada por la licencia de uso es una falta muy grave y se sanciona con:",
+      "options": [
+        "Depósito temporal.",
+        "Internamiento por 90 días.",
+        "Multa.",
+        "Decomiso.",
+        "C y D son correctas."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-10",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "10. Según el Art.37 Inciso m) de la Ley 30299 usar silenciadores o dispositivos que alteren u oculten la apariencia o funcionamiento de las armas, excepto en armas destinadas para caza es una falta muy grave y se sanciona con:",
+      "options": [
+        "Depósito temporal.",
+        "Internamiento por 120 días.",
+        "Multa y decomiso.",
+        "Cancelación de la licencia en forma temporal.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "OF-11",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "11. Según el Art.37 Inciso f) de la Ley 30299 portar o usar armas de fuego en manifestaciones públicas, espectáculos con afluencia de público, centros de esparcimiento entre otros espacios públicos es una falta muy grave y se sanciona con:",
+      "options": [
+        "Internamiento del arma por 30 días.",
+        "Multa.",
+        "Decomiso.",
+        "Incautación.",
+        "B y C son correctas."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-12",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "12. Según el Art.27 del Reglamento de la Ley 30299 Almacenar, exhibir, portar o poseer armas de terceros sin autorización es una falta muy grave y se sanciona con:",
+      "options": [
+        "Cancelación de la licencia por 90 días.",
+        "Internamiento del arma por 120 días.",
+        "Incautación y decomiso.",
+        "Multa y decomiso.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-13",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "13. Según el Artículo 16.7 del Reglamento de la Ley 30299 Transferir, otorgar, dar o ceder armas de fuego a terceros que no tengan autorización o licencia de uso es una falta muy grave y se sanciona con:",
+      "options": [
+        "Cancelación de la licencia.",
+        "Internamiento temporal del arma.",
+        "Decomiso del arma.",
+        "Multa y decomiso.",
+        "A y C son correctas."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-14",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "14. Según el Artículo 32 de la Ley 30299 no depositar el arma de fuego por disposición o mandato de la autoridad competente en el plazo establecido (SUCAMEC, PNP, Poder Judicial o Ministerio Público) es una falta muy grave y se sanciona con:",
+      "options": [
+        "Cancelación de la licencia de uso de arma de fuego.",
+        "Internamiento por 30 días del arma de fuego.",
+        "Decomiso del arma de fuego.",
+        "Multa y decomiso.",
+        "A y C son correctas."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-15",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "15. Según el Artículo 37 de la Ley 30299 Art.18,19,20,21,22 y 23 del Reglamento, portar o usar armas de fuego en una modalidad distinta a la autorizada es una falta muy grave y se sanciona con:",
+      "options": [
+        "Cancelación de la licencia de uso de arma de fuego.",
+        "Decomiso del arma de fuego.",
+        "Internamiento del arma por 90 días.",
+        "Multa y decomiso.",
+        "A y B son correctas."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-16",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "16. Según el Artículo 37 Inciso b) de la Ley 30299 efectuar modificaciones que alteren o eliminen las características identificatorias del arma de fuego o efectuar modificaciones que alteren la cadencia de tiro, el calibre o la potencia del arma de fuego es una falta muy grave y se sanciona con:",
+      "options": [
+        "Multa.",
+        "Cancelación de la licencia de uso de arma de fuego y decomiso.",
+        "Internamiento del arma por 60 días.",
+        "Multa y decomiso.",
+        "Todas las anteriores son correctas."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "OF-17",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "17. Según el Artículo 16 del Reglamento de la Ley 30299 portar, usar, importar, comercializar armas de fuego de cadencia automática o con calibres mayores a las permitidas es una falta muy grave y se sanciona con:",
+      "options": [
+        "Cancelación de la licencia de arma de fuego.",
+        "Multa.",
+        "Decomiso.",
+        "Internamiento del arma por 120 días.",
+        "A y C son correctas."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-18",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "18. Según el Artículo 37 Inciso b) de la Ley 30299 portar o usar armas de fuego de uso civil con las letras o números identificatorios erradicados, ilegibles, modificados o borrados, es una falta muy grave y se sanciona con:",
+      "options": [
+        "Internamiento temporal del arma de fuego.",
+        "Multa.",
+        "Decomiso y cancelación de la licencia de uso de arma de fuego.",
+        "Multa y decomiso.",
+        "A y B son correctas."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "OF-19",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "19. Según el Artículo 37 Inciso c) de la Ley 30299 portar armas con la cadencia el calibre o la potencia alteradas o modificadas, es una falta muy grave y se sanciona con:",
+      "options": [
+        "Internamiento temporal del arma de fuego.",
+        "Multa.",
+        "Decomiso y cancelación de la licencia de uso de arma de fuego.",
+        "Multa y decomiso.",
+        "Internamiento por 90 días del arma de fuego."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "OF-20",
+      "topic": "Infracciones y sanciones",
+      "scope": "general",
+      "prompt": "20. Según el Artículo 37 literal g) de la Ley 30299 y Artículo 28 del Reglamento poseer, portar o usar armas de fuego sin licencia de uso, es una falta muy grave y se sanciona con:",
+      "options": [
+        "Internamiento temporal del arma de fuego.",
+        "Incautación.",
+        "Decomiso y cancelación de la licencia de uso de arma de fuego.",
+        "Multa y decomiso.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-21",
+      "topic": "Medidas de seguridad",
+      "scope": "general",
+      "prompt": "21. En el hogar las armas de fuego se deben guardar:",
+      "options": [
+        "Abastecidas y en un lugar seguro bajo llave.",
+        "Cargadas listas para ser usadas.",
+        "Descargadas y separadas de la munición.",
+        "En un lugar seguro bajo llave.",
+        "C y D son correctas."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-22",
+      "topic": "Medidas de seguridad",
+      "scope": "general",
+      "prompt": "22. En el hogar los miembros de la familia deben:",
+      "options": [
+        "Conocer los riesgos que existe al manipular un arma de fuego.",
+        "Aprender a usar el arma de fuego.",
+        "Aprender a disparar.",
+        "Tener la llave de la caja donde se guarda el arma.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "OF-23",
+      "topic": "Medidas de seguridad",
+      "scope": "general",
+      "prompt": "23. En el hogar explicar a la familia especialmente a los niños en caso encuentren un arma de fuego procedan a:",
+      "options": [
+        "Que la dejen donde esté.",
+        "Que avisen a una persona adulta.",
+        "Que la lleven a su domicilio.",
+        "Que verifiquen si está cargada.",
+        "A y B son correctas."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-24",
+      "topic": "Medidas de seguridad",
+      "scope": "short",
+      "prompt": "24. En el manejo de la pistola cuál es la primera medida de seguridad a tener en cuenta:",
+      "options": [
+        "Rastrillar 3 veces la corredera de la pistola y percutar.",
+        "Verificar la recámara de la pistola.",
+        "Apuntar a un lugar seguro y retirar la cacerina de la pistola.",
+        "Disparar el arma a un sitio donde no se pueda lastimar a nadie.",
+        "Mirar por la boca del cañón."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "OF-25",
+      "topic": "Medidas de seguridad",
+      "scope": "general",
+      "prompt": "25. En el manejo de cualquier arma que es lo primero que se debe hacer antes de manipularla:",
+      "options": [
+        "Mirar por la boca del cañón para verificar si el arma está cargada.",
+        "Apuntar el arma a un lugar seguro donde no pueda dañar a otras personas.",
+        "Desabastecer el arma de fuego.",
+        "Desensamblar el arma de fuego.",
+        "Presionar el disparador."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "OF-26",
+      "topic": "Medidas de seguridad",
+      "scope": "short",
+      "prompt": "26. En el manejo del revolver cuál es la primera medida de seguridad a tener en cuenta:",
+      "options": [
+        "Presionar el disparador.",
+        "Apuntar a una persona.",
+        "Mirar por la boca del cañón.",
+        "Amartillar el arma de fuego.",
+        "Ninguna de las anteriores es correcta."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-27",
+      "topic": "Medidas de seguridad",
+      "scope": "short",
+      "prompt": "27. Marque la alternativa incorrecta en las medidas de seguridad en el manejo de una pistola:",
+      "options": [
+        "Apuntar a un lugar seguro donde no se pueda dañar a nadie.",
+        "No apuntar a algo o alguien al que no se quiera disparar.",
+        "Colocar el dedo en el disparador o gatillo sólo si se va a disparar.",
+        "Verificar la recámara de la pistola.",
+        "Percutar la pistola para liberar el cartucho de la recámara."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-28",
+      "topic": "Medidas de seguridad",
+      "scope": "short",
+      "prompt": "28. En el manejo del revólver, si este se encuentra amartillado, que acción debe realizarse para no disparar el arma:",
+      "options": [
+        "Liberar el tambor del revolver.",
+        "Disparar hacia una zona segura.",
+        "Llevar hacia atrás el martillo.",
+        "Llevar simultáneamente el disparador y el martillo hacia delante.",
+        "Quitar la varilla extractora."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-41",
+      "topic": "Modalidades y licencias",
+      "scope": "general",
+      "prompt": "41. No es un requisito para la modalidad de colección:",
+      "options": [
+        "Declaración Jurada de la efectiva posesión del o las armas de fuego de su propiedad.",
+        "Formulario de solicitud debidamente suscrito y firmado.",
+        "Exhibir documento de identidad vigente y legible o copia del carné de extranjería vigente y legible.",
+        "Resolución emitida por el Ministerio de Cultura para Coleccionistas.",
+        "Haber aprobado la evaluación Teórico Practica ante la SUCAMEC."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-42",
+      "topic": "Modalidades y licencias",
+      "scope": "general",
+      "prompt": "42. Marque la respuesta correcta respecto a la modalidad de colección:",
+      "options": [
+        "Las armas de colección requieren contar con tarjeta de propiedad exceptuándose el requisito del número de identificación a las armas manufacturadas en el año 1898 o antes.",
+        "Las armas de fuego de colección pueden ser usadas en la modalidad de caza.",
+        "La SUCAMEC no autoriza el traslado de armas de fuego de colección con fines didácticos.",
+        "Son armas de colección aquellas fabricadas hasta el año 1888.",
+        "No está permitido la compra y uso de municiones para el arma de fuego de colección."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "OF-43",
+      "topic": "Modalidades y licencias",
+      "scope": "general",
+      "prompt": "43. Cuál es el requisito adicional para la modalidad de colección:",
+      "options": [
+        "Declaración Jurada de la Efectiva posesión de las armas de su propiedad.",
+        "Resolución del Ministerio de Cultura reconociendo al solicitante como coleccionista.",
+        "Constancia de una asociación o club de coleccionistas acreditado debidamente en el ministerio de Cultura.",
+        "Certificado temporal donde se acredite la fecha de fabricación del arma de fuego, mediante prueba de carbono emitido por la Dirección de Criminalística de la Policía Nacional.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "OF-44",
+      "topic": "Modalidades y licencias",
+      "scope": "general",
+      "prompt": "44. Marque la Respuesta Correcta respecto a las armas de colección:",
+      "options": [
+        "Deben permanecer descargadas y desabastecidas, asimismo debe desmontarse el mecanismo de disparo si sus características lo permiten, salvo fines didácticos o de exhibición.",
+        "El porte de las armas de colección se encuentra permitido.",
+        "La compra y uso de municiones para el arma de fuego de colección está permitido en galerías de tiro o para fines de exhibición.",
+        "A y C son correctas.",
+        "Todas son correctas."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-45",
+      "topic": "Modalidades y licencias",
+      "scope": "general",
+      "prompt": "45. Las licencias en la modalidad de seguridad privada son conocidas como:",
+      "options": [
+        "Licencia tipo C.",
+        "Licencia tipo L3.",
+        "Licencia tipo L6.",
+        "Licencia tipo L4.",
+        "Licencia tipo Colección."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-46",
+      "topic": "Modalidades y licencias",
+      "scope": "general",
+      "prompt": "46. Las licencias en la modalidad colección son conocidas como:",
+      "options": [
+        "Licencia tipo S.",
+        "Licencia tipo LS.",
+        "Licencia tipo L6.",
+        "Licencia tipo L5S.",
+        "Licencia tipo Sispe."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "OF-47",
+      "topic": "Modalidades y licencias",
+      "scope": "general",
+      "prompt": "47. Marque la respuesta correcta respecto a la renovación de licencia Sispe:",
+      "options": [
+        "Para la renovación de licencia del personal de seguridad estos deberán adjuntar los mismos requisitos exigidos para el trámite de licencia inicial.",
+        "Para la renovación de licencia del personal de seguridad ya no deberá adjuntar el requisito de evaluación teórico práctica.",
+        "Para la renovación de licencia del personal de seguridad ya no deberá adjuntar el requisito de certificado de salud psicosomático.",
+        "Para la renovación de licencia del personal de seguridad ya no deberá adjuntar el requisito de archivo con foto digitalizada.",
+        "Para la renovación de licencia del personal de seguridad ya no deberá adjuntar el requisito de verificación de arma de fuego."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "OF-48",
+      "topic": "Modalidades y licencias",
+      "scope": "general",
+      "prompt": "48. Marque la alternativa incorrecta respecto a los requisitos para la licencia Sispe:",
+      "options": [
+        "Solicitud debidamente suscrita y firmada por el solicitante.",
+        "Haber aprobado la evaluación teórica practica ante la SUCAMEC.",
+        "Declaración Jurada de cumplir con las condiciones establecidas en el artículo 7 de la Ley, de acuerdo al formulario aprobado por SUCAMEC.",
+        "Copia del Carnet de personal de seguridad emitido por la Gerencia de Servicio de Seguridad Privada.",
+        "Copia del comprobante que acredite el pago correspondiente por el trámite, indicando número de RUC vigente del solicitante."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-49",
+      "topic": "Modalidades y licencias",
+      "scope": "general",
+      "prompt": "49. Según el Artículo 15 de la Ley 30299 el personal de seguridad puede usar:",
+      "options": [
+        "Pistolas.",
+        "Revólveres.",
+        "Escopetas.",
+        "Carabinas.",
+        "Todas las anteriores son correctas."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-50",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "general",
+      "prompt": "50. El calibre en las armas de fuego se mide:",
+      "options": [
+        "En el diámetro interior del cañón de las armas de fuego.",
+        "En el diámetro exterior del cañón de las armas de fuego.",
+        "En el diámetro exterior de los casquillos.",
+        "En la recámara.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "OF-51",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "long",
+      "prompt": "51. Cuál de los siguientes calibres NO es considerado calibre de escopeta:",
+      "options": [
+        "410 mm.",
+        "16 GA.",
+        "12 GA.",
+        "10 GA.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "OF-52",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "long",
+      "prompt": "52. Es una medida de seguridad en el manejo de la escopeta:",
+      "options": [
+        "No dirigir el cañón a otra persona, así estuviera descargada.",
+        "Presumir que el arma siempre se encuentra cargada.",
+        "Trasladar el arma cargada en un embalaje adecuado.",
+        "A y B son correctas.",
+        "B y C son correctas."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-53",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "long",
+      "prompt": "53. ¿Qué es lo que nunca debemos hacer cuando desconozcamos el funcionamiento de una escopeta?:",
+      "options": [
+        "Percutar para verificar que no esté cargada.",
+        "Manipularla.",
+        "Guardarla en su funda.",
+        "A y B son correctas.",
+        "Todas las anteriores."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-54",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "long",
+      "prompt": "54. ¿Cuántos golpes de seguridad es recomendable con la escopeta luego de cerciorarte que no hay munición en la recámara?:",
+      "options": [
+        "2 golpes.",
+        "1 golpe.",
+        "3 golpes.",
+        "4 golpes.",
+        "Ningún golpe."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "OF-55",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "long",
+      "prompt": "55. La escopeta es considerada como:",
+      "options": [
+        "Arma corta.",
+        "Arma Larga.",
+        "Arma individual.",
+        "Arma colectiva.",
+        "B y C son Correctas."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-56",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "long",
+      "prompt": "56. Según su funcionamiento las escopetas autorizadas para uso civil pueden ser:",
+      "options": [
+        "Automáticas.",
+        "Semiautomática.",
+        "Tiro por tiro.",
+        "B y C son correctas.",
+        "Todas las anteriores."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-57",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "long",
+      "prompt": "57. Las escopetas de caza generalmente tienen el ánima:",
+      "options": [
+        "Rayada.",
+        "Estriada.",
+        "Lisa.",
+        "A y C son correctas.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "OF-58",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "long",
+      "prompt": "58. ¿Qué función cumple el guardamonte en una escopeta de caza?",
+      "options": [
+        "Para proteger la mano del tirador.",
+        "Para proteger el eyector.",
+        "Para proteger el seguro del arma.",
+        "Para proteger el disparador.",
+        "Para proteger el destrabador."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-59",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "long",
+      "prompt": "59. ¿Qué función cumple la culata de una escopeta de caza?",
+      "options": [
+        "Hace que el encare y el apoyo del arma en el hombro del tirador, sean correctos.",
+        "Para minimizar los efectos de la fuerza de retroceso al ser disparada el arma.",
+        "Para eyectar los casquillos.",
+        "Para que el arma tenga menos estruendo.",
+        "A y B son correctas."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "OF-60",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "long",
+      "prompt": "60. La cantonera de la escopeta sirve para:",
+      "options": [
+        "Para apuntar el arma.",
+        "Para cargar el arma.",
+        "Para apoyar el arma en una superficie.",
+        "Para abastecer el arma.",
+        "Para eyectar el casquillo del arma."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "OF-61",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "long",
+      "prompt": "61. Las escopetas pueden ser usadas en las siguientes modalidades:",
+      "options": [
+        "Defensa personal.",
+        "Seguridad privada.",
+        "Luaspe.",
+        "Todas las anteriores.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-62",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "long",
+      "prompt": "62. Elija la respuesta incorrecta en el sistema de funcionamiento de las escopetas autorizadas para uso civil:",
+      "options": [
+        "Semiautomática.",
+        "Tiro por tiro.",
+        "De repetición.",
+        "Automático.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-63",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "long",
+      "prompt": "63. Como se realiza el abastecimiento de la escopeta de bombeo:",
+      "options": [
+        "De manera automático.",
+        "De manera manual.",
+        "De manera Semiautomática.",
+        "A y C son correctas.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "OF-64",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "long",
+      "prompt": "64. Como se efectúa la extracción del casquillo de una escopeta de tipo bisagra:",
+      "options": [
+        "A través de la ventana de eyección.",
+        "Presionando el disparador.",
+        "Accionando el martillo percutor hacia atrás.",
+        "Abrir el cerrojo del arma mediante la palanca liberadora y extraer el casquillo con la mano.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "OF-65",
+      "topic": "Escopeta y conocimientos técnicos",
+      "scope": "long",
+      "prompt": "65. Las escopetas autorizadas bajo la modalidad de seguridad privada son:",
+      "options": [
+        "Escopetas con sistema de abastecimiento de bombeo o semiautomáticas, hasta un máximo de doce (12) gauge, con uso fuera del radio urbano.",
+        "Escopetas con sistema de abastecimiento automático o semiautomático, hasta un máximo de doce (12) gauge, con uso fuera del radio urbano.",
+        "Escopetas con sistema de abastecimiento de bombeo o semiautomáticas, hasta un máximo de diez (10) gauge, con uso fuera del radio urbano.",
+        "Escopetas con sistema de abastecimiento automático o semiautomático, hasta un máximo de diez (10) gauge, con uso fuera del radio urbano.",
+        "Ninguna de las anteriores."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "VF-01",
+      "topic": "Verdadero o Falso",
+      "scope": "short",
+      "prompt": "V/F 1. En los revólveres, la recámara se encuentra en la parte anterior del cañón.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-02",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 2. Las armas de ánima lisa tienen menor alcance que las de ánima rayada o estriada.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "VF-03",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 3. Las armas de fuego son consideradas como armas letales.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "VF-04",
+      "topic": "Verdadero o Falso",
+      "scope": "short",
+      "prompt": "V/F 4. La capacidad del cargador permitido para pistola es hasta 15 cartuchos.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-05",
+      "topic": "Verdadero o Falso",
+      "scope": "short",
+      "prompt": "V/F 5. El calibre 9x19 mm está permitido para defensa personal.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "VF-06",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 6. Está permitido usar un arma distinta a la autorizada siempre que se lleve consigo la tarjeta de propiedad y licencia.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-07",
+      "topic": "Verdadero o Falso",
+      "scope": "short",
+      "prompt": "V/F 7. En las pistolas semiautomáticas la recámara se encuentra en la parte posterior del cañón.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "VF-08",
+      "topic": "Verdadero o Falso",
+      "scope": "short",
+      "prompt": "V/F 8. Es una medida de seguridad entregar una pistola a otra persona solamente retirando el cargador.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-09",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 9. Con licencia en la modalidad de defensa personal está permitido el uso de armas de seguridad privada.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-10",
+      "topic": "Verdadero o Falso",
+      "scope": "short",
+      "prompt": "V/F 10. El revólver se abastece a través de una cacerina metálica.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-11",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 11. El percutor es el que extrae el casquillo de la recámara.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-12",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 12. El mantenimiento de las armas de fuego sólo se realizará cuando van a permanecer guardadas.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-13",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 13. Está permitido efectuar modificaciones a las armas de fuego.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-14",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 14. Está permitido usar un arma de fuego distinta a la autorizada en la tarjeta de propiedad.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-15",
+      "topic": "Verdadero o Falso",
+      "scope": "short",
+      "prompt": "V/F 15. Una pistola calibre .380 ACP puede disparar un cartucho calibre 9 mm corto.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "VF-16",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 16. El calibre en las armas de fuego se mide en el diámetro exterior del cañón.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-17",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 17. No está permito darle al arma de fuego un uso distinto al autorizado.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "VF-18",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 18. Las armas semiautomáticas son aquellas que se cargan automáticamente y disparan tiro por tiro.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "VF-19",
+      "topic": "Verdadero o Falso",
+      "scope": "short",
+      "prompt": "V/F 19. Un revólver calibre .38 SPL puede disparar cartuchos calibre .32 ACP.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-20",
+      "topic": "Verdadero o Falso",
+      "scope": "long",
+      "prompt": "V/F 20. Las carabinas de cadencia automática solo están permitidas para uso civil en la modalidad de deporte y tiro recreativo.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-21",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 21. Una de las medidas de seguridad con las armas de fuego es enviar a otra persona a verificar si su arma está cargada o descargada.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-22",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 22. Las partes o componentes de la munición son bala, casquillo, pólvora y fulminante.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "VF-23",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 23. Mantener el dedo fuera del disparador cuando se manipula un arma de fuego es una medida de seguridad.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "VF-24",
+      "topic": "Verdadero o Falso",
+      "scope": "short",
+      "prompt": "V/F 24. Una pistola calibre 9x19 mm puede disparar cartuchos calibre 9x17 mm.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-25",
+      "topic": "Verdadero o Falso",
+      "scope": "short",
+      "prompt": "V/F 25. Un revólver calibre .38 SPL puede disparar cartuchos calibre .380 ACP.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-26",
+      "topic": "Verdadero o Falso",
+      "scope": "long",
+      "prompt": "V/F 26. Las escopetas están permitidas para defensa personal para usuarios que habiten en zona rural.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "VF-27",
+      "topic": "Verdadero o Falso",
+      "scope": "short",
+      "prompt": "V/F 27. La diferencia principal entre una pistola y un revólver está en su sistema de carga.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "VF-28",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 28. El usuario está autorizado a recortar los cañones de las armas de fuego para hacerlas más portátiles.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-29",
+      "topic": "Verdadero o Falso",
+      "scope": "short",
+      "prompt": "V/F 29. Está permitido usar dispositivos láser en armas de defensa personal.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-30",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 30. El número de armas permitidas para defensa personal es de hasta un máximo de dos armas por cada persona, excepcionalmente tres.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "VF-31",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 31. Se puede utilizar un arma de la modalidad de defensa personal para la caza deportiva.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-32",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 32. Está prohibido portar armas de fuego bajo el consumo de alcohol.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "VF-33",
+      "topic": "Verdadero o Falso",
+      "scope": "general",
+      "prompt": "V/F 33. La pérdida de la vigencia de la licencia suspende el porte del arma de fuego.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "VF-34",
+      "topic": "Verdadero o Falso",
+      "scope": "long",
+      "prompt": "V/F 34. La SUCAMEC excepcionalmente, autoriza armas largas para defensa personal, únicamente a los usuarios que habiten en zona urbana.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "VF-35",
+      "topic": "Verdadero o Falso",
+      "scope": "long",
+      "prompt": "V/F 35. Se puede usar un arma de la modalidad de caza para deporte y tiro recreativo.",
+      "options": [
+        "Verdadero (V)",
+        "Falso (F)"
+      ],
+      "correctIndex": 1
+    }
+  ]
+}

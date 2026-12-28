@@ -1,0 +1,6 @@
+{
+  "name": "Simulador SUCAMEC (L1–L5)",
+  "description": "Simulador interactivo de estudio, examen teórico tipo MTC y evaluación digital de manipulación segura de armas para licencias SUCAMEC L1 a L5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

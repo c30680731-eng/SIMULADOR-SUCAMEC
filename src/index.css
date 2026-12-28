@@ -1,0 +1,366 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Base defaults: Day + Verde Oliva */
+:root,
+[data-appearance="day"] {
+  --bg-canvas: #f2f4ee;
+  --bg-surface: #ffffff;
+  --bg-subtle: #e9ece3;
+  --bg-input: #f6f7f3;
+  --bg-header: rgba(255, 255, 255, 0.92);
+  --bg-blueprint: #ecefe7;
+  --grid-line: rgba(34, 42, 24, 0.065);
+
+  --text-primary: #1c2217;
+  --text-secondary: #434c3a;
+  --text-muted: #66705b;
+
+  --border-subtle: rgba(28, 34, 23, 0.09);
+  --border-strong: rgba(28, 34, 23, 0.18);
+
+  --shadow-card: 0 1px 2px rgba(20, 26, 16, 0.05), 0 8px 24px -14px rgba(20, 26, 16, 0.12);
+  --shadow-soft: 0 1px 3px rgba(20, 26, 16, 0.045);
+
+  /* Semantic feedback (high contrast day) */
+  --ok-bg: #ecf6ee;
+  --ok-border: #a7d4b1;
+  --ok-text: #164927;
+  --ok-solid: #1f6e3a;
+
+  --err-bg: #fbefef;
+  --err-border: #e5b3b3;
+  --err-text: #6e1d1d;
+  --err-solid: #a62626;
+
+  --warn-bg: #fbf4e4;
+  --warn-border: #e3c98a;
+  --warn-text: #5c3f0a;
+  --warn-solid: #a66c12;
+}
+
+/* Night mode base surfaces */
+[data-appearance="night"] {
+  --bg-canvas: #121510;
+  --bg-surface: #1b2017;
+  --bg-subtle: #252c20;
+  --bg-input: #171c14;
+  --bg-header: rgba(22, 26, 19, 0.92);
+  --bg-blueprint: #151a12;
+  --grid-line: rgba(220, 230, 205, 0.06);
+
+  --text-primary: #eef1e9;
+  --text-secondary: #c2c9b8;
+  --text-muted: #8e9782;
+
+  --border-subtle: rgba(235, 240, 225, 0.09);
+  --border-strong: rgba(235, 240, 225, 0.2);
+
+  --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.28), 0 12px 28px -16px rgba(0, 0, 0, 0.45);
+  --shadow-soft: 0 1px 4px rgba(0, 0, 0, 0.22);
+
+  /* Semantic feedback (calm readable night) */
+  --ok-bg: rgba(34, 96, 54, 0.22);
+  --ok-border: rgba(88, 179, 117, 0.4);
+  --ok-text: #a9e5ba;
+  --ok-solid: #2f8a4c;
+
+  --err-bg: rgba(138, 38, 38, 0.24);
+  --err-border: rgba(224, 112, 112, 0.42);
+  --err-text: #f5b8b8;
+  --err-solid: #b83232;
+
+  --warn-bg: rgba(145, 96, 20, 0.22);
+  --warn-border: rgba(224, 176, 82, 0.42);
+  --warn-text: #f4d493;
+  --warn-solid: #be821f;
+}
+
+/* =====================================================
+   Tactical Theme 1: VERDE OLIVA (Campo militar)
+   ===================================================== */
+[data-appearance="day"][data-theme="olive"] {
+  --bg-canvas: #f2f4ee;
+  --bg-subtle: #e7ebe0;
+  --bg-blueprint: #ebeede;
+  --accent: #4b5e26;
+  --accent-hover: #3d4d1f;
+  --accent-soft: #e6ecd9;
+  --accent-soft-border: #bcc9a0;
+  --accent-text: #35441a;
+  --accent-fg: #f7f9f2;
+  --accent-glow: rgba(75, 94, 38, 0.08);
+}
+
+[data-appearance="night"][data-theme="olive"] {
+  --bg-canvas: #121610;
+  --bg-surface: #1a2016;
+  --bg-subtle: #242c1e;
+  --bg-input: #151a12;
+  --bg-header: rgba(20, 25, 17, 0.92);
+  --bg-blueprint: #141911;
+  --accent: #8fa84e;
+  --accent-hover: #a1bb5e;
+  --accent-soft: rgba(143, 168, 78, 0.16);
+  --accent-soft-border: rgba(143, 168, 78, 0.42);
+  --accent-text: #bdd47e;
+  --accent-fg: #14180c;
+  --accent-glow: rgba(143, 168, 78, 0.11);
+}
+
+/* =====================================================
+   Tactical Theme 2: ARENA DESIERTO (Coyote / Tan)
+   ===================================================== */
+[data-appearance="day"][data-theme="desert"] {
+  --bg-canvas: #f6f2eb;
+  --bg-surface: #fffdf9;
+  --bg-subtle: #ede6da;
+  --bg-input: #f8f4ed;
+  --bg-header: rgba(255, 253, 249, 0.92);
+  --bg-blueprint: #efe9de;
+  --text-primary: #261e14;
+  --text-secondary: #514434;
+  --text-muted: #766651;
+  --border-subtle: rgba(38, 30, 20, 0.09);
+  --border-strong: rgba(38, 30, 20, 0.2);
+  --accent: #8a6230;
+  --accent-hover: #704f25;
+  --accent-soft: #f2e8d8;
+  --accent-soft-border: #d4ba91;
+  --accent-text: #65451e;
+  --accent-fg: #fffaf2;
+  --accent-glow: rgba(138, 98, 48, 0.085);
+}
+
+[data-appearance="night"][data-theme="desert"] {
+  --bg-canvas: #16130f;
+  --bg-surface: #201b15;
+  --bg-subtle: #2b241c;
+  --bg-input: #191510;
+  --bg-header: rgba(25, 21, 16, 0.92);
+  --bg-blueprint: #181410;
+  --text-primary: #f3ede2;
+  --text-secondary: #cbbca8;
+  --text-muted: #988872;
+  --border-subtle: rgba(243, 237, 226, 0.09);
+  --border-strong: rgba(243, 237, 226, 0.2);
+  --accent: #d2a460;
+  --accent-hover: #dfb574;
+  --accent-soft: rgba(210, 164, 96, 0.16);
+  --accent-soft-border: rgba(210, 164, 96, 0.42);
+  --accent-text: #e8c790;
+  --accent-fg: #1b140b;
+  --accent-glow: rgba(210, 164, 96, 0.1);
+}
+
+/* =====================================================
+   Tactical Theme 3: GRIS ACERO (Naval / Blindado)
+   ===================================================== */
+[data-appearance="day"][data-theme="steel"] {
+  --bg-canvas: #eef2f5;
+  --bg-surface: #ffffff;
+  --bg-subtle: #e2e8ee;
+  --bg-input: #f4f7f9;
+  --bg-header: rgba(255, 255, 255, 0.92);
+  --bg-blueprint: #e6ecf1;
+  --text-primary: #16202a;
+  --text-secondary: #3c4d5d;
+  --text-muted: #607385;
+  --border-subtle: rgba(22, 32, 42, 0.09);
+  --border-strong: rgba(22, 32, 42, 0.19);
+  --accent: #2e4a62;
+  --accent-hover: #22384b;
+  --accent-soft: #e2ebf2;
+  --accent-soft-border: #adc1d1;
+  --accent-text: #21374a;
+  --accent-fg: #f4f8fb;
+  --accent-glow: rgba(46, 74, 98, 0.08);
+}
+
+[data-appearance="night"][data-theme="steel"] {
+  --bg-canvas: #10151b;
+  --bg-surface: #171f27;
+  --bg-subtle: #202a35;
+  --bg-input: #131920;
+  --bg-header: rgba(18, 24, 31, 0.92);
+  --bg-blueprint: #121820;
+  --text-primary: #eaf0f5;
+  --text-secondary: #b9c7d4;
+  --text-muted: #8295a7;
+  --border-subtle: rgba(234, 240, 245, 0.09);
+  --border-strong: rgba(234, 240, 245, 0.2);
+  --accent: #7ca2c4;
+  --accent-hover: #94b5d3;
+  --accent-soft: rgba(124, 162, 196, 0.16);
+  --accent-soft-border: rgba(124, 162, 196, 0.42);
+  --accent-text: #aecce6;
+  --accent-fg: #0d141b;
+  --accent-glow: rgba(124, 162, 196, 0.1);
+}
+
+/* =====================================================
+   Tactical Theme 4: NEGRO TÁCTICO (Carbón / Ámbar)
+   ===================================================== */
+[data-appearance="day"][data-theme="obsidian"] {
+  --bg-canvas: #f2f1ee;
+  --bg-surface: #ffffff;
+  --bg-subtle: #e6e4de;
+  --bg-input: #f6f5f2;
+  --bg-header: rgba(255, 255, 255, 0.92);
+  --bg-blueprint: #e9e7e2;
+  --text-primary: #18181b;
+  --text-secondary: #414147;
+  --text-muted: #686870;
+  --border-subtle: rgba(24, 24, 27, 0.1);
+  --border-strong: rgba(24, 24, 27, 0.2);
+  --accent: #27272a;
+  --accent-hover: #141416;
+  --accent-soft: #f5ebd8;
+  --accent-soft-border: #d9b677;
+  --accent-text: #8c5009;
+  --accent-fg: #fafafa;
+  --accent-glow: rgba(180, 105, 20, 0.06);
+}
+
+[data-appearance="night"][data-theme="obsidian"] {
+  --bg-canvas: #0f0f11;
+  --bg-surface: #17171a;
+  --bg-subtle: #222226;
+  --bg-input: #131315;
+  --bg-header: rgba(19, 19, 22, 0.94);
+  --bg-blueprint: #111113;
+  --text-primary: #f2f2f0;
+  --text-secondary: #c0c0bc;
+  --text-muted: #8a8a85;
+  --border-subtle: rgba(242, 242, 240, 0.09);
+  --border-strong: rgba(242, 242, 240, 0.2);
+  --accent: #e09a34;
+  --accent-hover: #ebb054;
+  --accent-soft: rgba(224, 154, 52, 0.15);
+  --accent-soft-border: rgba(224, 154, 52, 0.42);
+  --accent-text: #f0bc6b;
+  --accent-fg: #14110b;
+  --accent-glow: rgba(224, 154, 52, 0.09);
+}
+
+/* Reading scale controlled from Configuración */
+html {
+  font-family: var(--font-sans);
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+html[data-font-scale="normal"] {
+  font-size: 15.5px;
+}
+
+html[data-font-scale="comfortable"] {
+  font-size: 16.5px;
+}
+
+html[data-font-scale="large"] {
+  font-size: 17.5px;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  background-image: radial-gradient(
+    ellipse 85% 380px at 50% -120px,
+    var(--accent-glow),
+    transparent 70%
+  );
+  background-repeat: no-repeat;
+  color: var(--text-primary);
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Theme-aware surfaces */
+.surface-card {
+  background-color: var(--bg-surface);
+  border-radius: 1.15rem;
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.surface-soft {
+  background-color: var(--bg-surface);
+  border-radius: 0.95rem;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid var(--border-subtle);
+}
+
+.blueprint-grid {
+  background-color: var(--bg-blueprint);
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Theme-aware buttons */
+.btn-accent {
+  background-color: var(--accent);
+  color: var(--accent-fg);
+  border: 1px solid transparent;
+  transition: background-color 150ms ease, transform 120ms ease, opacity 150ms ease;
+}
+
+.btn-accent:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+}
+
+.btn-accent:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+.btn-neutral {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.btn-neutral:hover:not(:disabled) {
+  background-color: var(--bg-subtle);
+  border-color: var(--border-strong);
+}
+
+/* Subtle range input */
+input[type="range"].tactical-range {
+  accent-color: var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
